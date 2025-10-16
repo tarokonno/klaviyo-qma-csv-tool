@@ -1,0 +1,4 @@
+# Rename to .env and fill in your Klaviyo private API key
+KLAVIYO_PRIVATE_API_KEY=pk_XXXXXXX
+PORT=3000
+ACCOUNT_NAME_MAP=pk_XXX=Account A,pk_YYY=Account B
